@@ -34,7 +34,7 @@ By transforming raw HR data into meaningful visual insights, this project helps 
 
 ## 📊 Dashboard Preview
 
-![HR Analytics Dashboard](Screenshots/hr-analytics-dashboard.webp)
+![HR Analytics Dashboard](hr_dashboards.png)
 
 ---
 
